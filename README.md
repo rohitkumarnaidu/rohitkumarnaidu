@@ -22,7 +22,7 @@
 
   <strong>CONNECT &amp; TRACK</strong><br />
 
-  <a href="https://www.linkedin.com/in/bappadala-rohith-kumar-naidu-19377130a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/bappadalarohithkumarnaidu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rohitbappadala@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://wakatime.com/@rohitkumarnaidu"><img src="https://img.shields.io/badge/WakaTime-Coding_activity-0D1117?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime" /></a>
 
@@ -47,7 +47,7 @@ I'm **Rohith Kumar**, a Computer Science student from Puducherry, India. My curr
 I'm also exploring the foundations of platform engineering—automation, developer experience, reliability, secure delivery and the infrastructure that helps teams ship confidently.
 
 ```yaml
-student:       B.Tech Computer Science and Engineering · 2026
+student:       B.Tech Computer Science and Engineering (Honours ML) · Class of 2028
 focus:         AI/ML · data analytics · full-stack development
 building:      intelligent workflows · developer tools · data-driven products
 learning:      model evaluation · RAG · system design · platform engineering
@@ -60,6 +60,7 @@ collaboration: open source · team projects · hackathons
 
 ### Now
 
+- **HiDevs** — GenAI Developer Intern (Oct 2026 – Present · 100-day GenAI & agent workflows)
 - Building and releasing **Forgevena**
 - Developing AI-powered road-safety systems with **SafeVixAI**
 - Contributing AI, data and integration work to **Berunda**
@@ -78,6 +79,13 @@ collaboration: open source · team projects · hackathons
 </td>
 </tr>
 </table>
+
+### Programs & open-source recognition
+
+- **Amazon ML Summer School 2026** — Selected Apprentice (Jul – Aug 2026)
+- **EduLinkUp Summer of Code (ELUSOC 2026)** — Top 10 Contributor
+- **Open Source Connect India (OSCI 2026)** — Open Source Contributor
+- **Infosys Springboard Internship 6.0** — Full Stack Developer Intern (**Aureus**)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -458,7 +466,7 @@ I'm interested in AI/ML, data-driven applications, open-source collaboration, fu
 **Have a project, learning opportunity or difficult idea? Let's talk.**
 
 <a href="mailto:rohitbappadala@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-rohitbappadala%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rohith" /></a>
-<a href="https://www.linkedin.com/in/bappadala-rohith-kumar-naidu-19377130a"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/bappadalarohithkumarnaidu/"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 <a href="https://github.com/rohitkumarnaidu"><img src="https://img.shields.io/badge/FOLLOW-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br /><br />
