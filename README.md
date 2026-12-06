@@ -278,11 +278,11 @@ Beyond my own repositories, I learn by contributing fixes, tests, architecture a
 <summary><b>Recent public activity</b></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#144](https://github.com/rohitkumarnaidu/Portfolio/pull/144) in [rohitkumarnaidu/Portfolio](https://github.com/rohitkumarnaidu/Portfolio)
-2. 💪 Opened PR [#144](https://github.com/rohitkumarnaidu/Portfolio/pull/144) in [rohitkumarnaidu/Portfolio](https://github.com/rohitkumarnaidu/Portfolio)
-3. 🎉 Merged PR [#119](https://github.com/Driftloom/Vaeloom/pull/119) in [Driftloom/Vaeloom](https://github.com/Driftloom/Vaeloom)
-4. 💪 Opened PR [#119](https://github.com/Driftloom/Vaeloom/pull/119) in [Driftloom/Vaeloom](https://github.com/Driftloom/Vaeloom)
-5. 🎉 Merged PR [#143](https://github.com/rohitkumarnaidu/Portfolio/pull/143) in [rohitkumarnaidu/Portfolio](https://github.com/rohitkumarnaidu/Portfolio)
+1. 💪 Opened PR [#122](https://github.com/Driftloom/Vaeloom/pull/122) in [Driftloom/Vaeloom](https://github.com/Driftloom/Vaeloom)
+2. 🎉 Merged PR [#1](https://github.com/Driftloom/vaeloom-skills/pull/1) in [Driftloom/vaeloom-skills](https://github.com/Driftloom/vaeloom-skills)
+3. 🗣 Commented on [#1](https://github.com/Driftloom/vaeloom-skills/pull/1#issuecomment-7461722235) in [Driftloom/vaeloom-skills](https://github.com/Driftloom/vaeloom-skills)
+4. 🗣 Commented on [#1](https://github.com/Driftloom/vaeloom-skills/pull/1#issuecomment-7457124803) in [Driftloom/vaeloom-skills](https://github.com/Driftloom/vaeloom-skills)
+5. 💪 Opened PR [#1](https://github.com/Driftloom/vaeloom-skills/pull/1) in [Driftloom/vaeloom-skills](https://github.com/Driftloom/vaeloom-skills)
 <!--END_SECTION:activity-->
 
 </details>
